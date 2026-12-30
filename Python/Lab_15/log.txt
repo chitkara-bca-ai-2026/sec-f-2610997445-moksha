@@ -1,0 +1,9 @@
+[2026-12-08 12:23:08] Program started. Initial students: 3
+[2026-12-08 12:23:08] Registered student: Simran (Roll No: 104)
+[2026-12-08 12:23:08] Updated Semester for Roll No 101 to 2
+[2026-12-08 12:23:08] Viewed academic performance for Roll No 104 - Total: 263, Result: PASS
+[2026-12-08 12:23:08] Deleted student record for Roll No 103
+[2026-12-08 12:23:08] Viewed all students (Total: 3)
+[2026-12-08 12:23:08] Searched student Roll No 101 - Found (Aman)
+[2026-12-08 12:23:08] Invalid menu choice entered: 9
+[2026-12-08 12:23:08] Exited Student Information Management System.

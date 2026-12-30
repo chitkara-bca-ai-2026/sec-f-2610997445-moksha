@@ -1,0 +1,6 @@
+[2026-12-30 23:25:05] Program started.
+[2026-12-30 23:25:05] Viewed saved notes - notes.txt does not exist yet
+[2026-12-30 23:25:05] Saved notes to notes.txt (38 characters)
+[2026-12-30 23:25:05] Viewed saved notes from notes.txt
+[2026-12-30 23:25:05] Invalid menu choice entered: "9"
+[2026-12-30 23:25:05] Exited Student Notes Management System.

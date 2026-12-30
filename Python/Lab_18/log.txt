@@ -1,0 +1,7 @@
+[2026-12-30 23:25:05] Program started.
+[2026-12-30 23:25:05] Calculated factorial of 5 = 120
+[2026-12-30 23:25:05] Factorial failed - negative number entered: -3
+[2026-12-30 23:25:05] Generated Fibonacci series (7 terms): [0, 1, 1, 2, 3, 5, 8]
+[2026-12-30 23:25:05] Fibonacci failed - invalid number of terms: 0
+[2026-12-30 23:25:05] Invalid menu choice entered: "9"
+[2026-12-30 23:25:05] Exited Mathematics Learning Tool.

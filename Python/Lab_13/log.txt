@@ -1,0 +1,10 @@
+[2026-12-08 12:04:47] Program started. Initial inventory: Notebook, Pen, Eraser, Ruler
+[2026-12-08 12:04:47] Viewed inventory: Notebook, Pen, Eraser, Ruler
+[2026-12-08 12:04:47] Added item: "Marker"
+[2026-12-08 12:04:47] Sorted inventory alphabetically: Eraser, Marker, Notebook, Pen, Ruler
+[2026-12-08 12:04:47] Removed item: "Pen"
+[2026-12-08 12:04:47] Remove failed - item not found: "Stapler"
+[2026-12-08 12:04:47] Viewed inventory: Eraser, Marker, Notebook, Ruler
+[2026-12-08 12:04:47] Invalid menu choice entered: "9"
+[2026-12-08 12:04:47] Exited Inventory Control System.
+[2026-12-30 23:31:02] Program started. Initial inventory: Notebook, Pen, Eraser, Ruler

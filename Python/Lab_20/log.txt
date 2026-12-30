@@ -1,0 +1,7 @@
+[2026-12-30 23:24:40] Program started.
+[2026-12-30 23:24:40] Created daily_log.txt with 3 default entries
+[2026-12-30 23:24:40] Displayed daily_log.txt (Total entries: 3)
+[2026-12-30 23:24:40] Added entry to daily_log.txt: "04:00 PM - Daily backup completed."
+[2026-12-30 23:24:40] Displayed daily_log.txt (Total entries: 4)
+[2026-12-30 23:24:40] Invalid menu choice entered: "9"
+[2026-12-30 23:24:40] Exited Office Daily Log Book.

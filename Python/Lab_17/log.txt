@@ -1,0 +1,9 @@
+[2026-12-30 23:24:39] Program started. Initial students: 3
+[2026-12-30 23:24:39] Viewed all student records (Total: 3)
+[2026-12-30 23:24:39] Added student: Simran (Roll No: 104, Marks: [88, 90, 85])
+[2026-12-30 23:24:39] Add student failed - Roll No 101 already exists
+[2026-12-30 23:24:39] Searched student Roll No 104 - Found (Simran)
+[2026-12-30 23:24:39] Searched student Roll No 199 - Not found
+[2026-12-30 23:24:39] Viewed all student records (Total: 4)
+[2026-12-30 23:24:39] Invalid menu choice entered: "9"
+[2026-12-30 23:24:39] Exited Student Records Management System.
